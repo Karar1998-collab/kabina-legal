@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — تطبيق كابينة</title>
+  <style>
+    :root {
+      --bg: #F2F1EC;
+      --card: #FAF9F6;
+      --border: #E5E4DF;
+      --text: #1F2937;
+      --muted: #6B7280;
+      --primary: #135D66;
+      --accent: #D97706;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.85;
+      padding: 20px 14px 48px;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .header {
+      background: #0D1E33;
+      color: #FAF9F6;
+      border-radius: 18px;
+      padding: 26px 22px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(217, 119, 6, 0.22);
+      color: #FCD34D;
+      border: 1px solid rgba(252, 211, 77, 0.35);
+      border-radius: 999px;
+      padding: 3px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .header h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+    }
+    .header p {
+      margin: 0;
+      color: #CBD5E1;
+      font-size: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--primary);
+    }
+    p { margin: 0 0 10px; font-size: 15px; }
+    ul { margin: 0; padding-right: 20px; }
+    li { margin-bottom: 6px; font-size: 15px; }
+    a { color: var(--primary); font-weight: 700; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 22px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="header">
+      <span class="badge">تطبيق كابينة — إدارة المولدات الأهلية</span>
+      <h1>سياسة الخصوصية</h1>
+      <p>آخر تحديث: كانون الأول 2026</p>
+    </header>
+
+    <section class="card">
+      <h2>1. مقدمة</h2>
+      <p>
+        يلتزم تطبيق <strong>«كابينة» (Kabina)</strong> بحماية خصوصية أصحاب المولدات الأهلية ومستخدمي التطبيق.
+        توضّح هذه السياسة نوع البيانات التي يتم جمعها، وكيفية تخزينها وحمايتها، وحقوقك الكاملة في إدارة بياناتك أو حذفها في أي وقت.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. البيانات التي نجمعها ونستخدمها</h2>
+      <p>يجمع التطبيق فقط البيانات اللازمة لتشغيل حسابك وإدارة مولدتك:</p>
+      <ul>
+        <li><strong>بيانات الحساب والتسجيل:</strong> الاسم الكامل، اسم المولدة، رقم الموبايل (والذي يُستخدم داخلياً كمعرّف تسجيل دخول/بريد إلكتروني منظم للمصادقة)، وكلمة السر المشفّرة.</li>
+        <li><strong>بيانات إدارة المولدة:</strong> أسماء الكابينات، بيانات المشتركين التي تُدخلها بنفسك (الاسم، رقم الجوزة، عدد الأمبيرات، نوع الخط، رقم الهاتف الاختياري، الديون السابقة)، التسعيرة الشهرية، الفواتير، الدفعات، والمصاريف.</li>
+        <li><strong>معلومات تقنية أساسية:</strong> حالة الاتصال بالإنترنت فقط لتنظيم المزامنة بين النسخة المحلية على جهازك والسحابة عند عودة الشبكة.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. تخزين البيانات والأمان</h2>
+      <ul>
+        <li>تُحفظ البيانات سحابياً في قاعدة بيانات <strong>Supabase</strong> المشفّرة مع عزل تام بين المولدات عبر سياسات أمان صارمة على مستوى الصفوف (Row Level Security)، بحيث لا يمكن لأي مولدة الاطلاع على بيانات مولدة أخرى.</li>
+        <li>تُحفظ نسخة محلية على جهازك لتسهيل العمل الميداني بدون إنترنت (Offline-First)، وتُمسح تلقائياً عند تسجيل الخروج أو حذف الحساب.</li>
+        <li>عند إرسال وصولات واتساب أو رسائل SMS، يتم فتح تطبيق واتساب أو الرسائل على جهازك مباشرة دون رفع جهات اتصالك إلى أي خادم خارجي.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. عدم بيع أو مشاركة البيانات</h2>
+      <p>
+        نحن <strong>لا نبيع ولا نؤجّر ولا نشارك</strong> بياناتك الشخصية أو بيانات مشتركي مولدتك مع أي طرف ثالث أو شبكات إعلانية نهائياً.
+        تُستخدم البيانات حصرياً لتقديم خدمة إدارة المولدة لصاحب الحساب.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. حقك في حذف الحساب والبيانات</h2>
+      <p>
+        يمكنك حذف حسابك وجميع بيانات مولدتك ومشتركيك نهائياً في أي وقت مباشرة من داخل التطبيق عبر:
+        <strong>الحساب ← حذف الحساب نهائياً</strong>، أو عبر التواصل المباشر مع فريق الدعم.
+      </p>
+      <p>
+        للاطلاع على الخطوات التفصيلية لحذف الحساب، يرجى زيارة صفحة:
+        <a href="./delete-account.html">حذف الحساب والبيانات</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. التواصل معنا</h2>
+      <p>
+        لأي استفسار بخصوص سياسة الخصوصية أو حماية البيانات، يمكنك التواصل مع إدارة تطبيق <strong>كابينة</strong> عبر واتساب الدعم المباشر:
+        <a href="https://wa.me/9647712999696" target="_blank" rel="noopener noreferrer">+964 771 299 9696</a>.
+      </p>
+    </section>
+
+    <p class="footer">© 2026 تطبيق كابينة (Kabina) — جميع الحقوق محفوظة.</p>
+  </main>
+</body>
+</html>
